@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>DBSCAN - Classificador Bancário</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>DBSCAN Bancário</h1>
+  <p>Classificação por agrupamento de clientes</p>
+
+  <label>Salário</label>
+  <input type="number" id="salario" placeholder="Ex: 3500">
+
+  <label>Idade</label>
+  <input type="number" id="idade" placeholder="Ex: 32">
+
+  <label>Estado Civil</label>
+  <select id="estadoCivil">
+    <option value="solteiro">Solteiro</option>
+    <option value="casado">Casado</option>
+    <option value="divorciado">Divorciado</option>
+    <option value="viuvo">Viúvo</option>
+  </select>
+
+  <label>Fidelidade Bancária</label>
+  <select id="fidelidade">
+    <option value="baixa">Baixa</option>
+    <option value="media">Média</option>
+    <option value="alta">Alta</option>
+  </select>
+
+  <label>Uso do Crédito</label>
+  <select id="usoCredito">
+    <option value="baixo">Baixo</option>
+    <option value="medio">Médio</option>
+    <option value="alto">Alto</option>
+  </select>
+
+  <button onclick="classificarCliente()">Classificar com DBSCAN</button>
+
+  <div id="resultado"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
